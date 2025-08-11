@@ -1,0 +1,12 @@
+echo "# Registro-semana-24-2" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/CamilaMorais04/Registro-semana-24-2.git
+ git push -u origin main
+
+segunda = 2
+sábado =segunda * 2
+domingo = / 2 
+ prit (Domingo)
